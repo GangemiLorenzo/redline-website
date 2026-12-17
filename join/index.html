@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You are invited to a duel - Redline</title>
+<meta name="description" content="Join a friend's 1v1 trading duel in Redline, a free game for iPhone with simulated money.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="../icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Redline">
+<meta property="og:title" content="You are invited to a duel">
+<meta property="og:description" content="Same chart, two players, one winner. Open the link to join in Redline.">
+<meta property="og:image" content="https://redline.lorenzogangemi.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="../">Redline</a><nav aria-label="Main"><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../support/">Support</a></nav></div></header>
+<main><div class="wrap">
+<h1>You are invited to a duel</h1>
+<p class="lead">You and a friend trade the same hidden chart with simulated money. The higher balance wins.</p>
+<div id="invite" hidden>
+<p class="dim">Your code</p>
+<p class="code" id="code"></p>
+</div>
+<ol class="steps">
+<li>Get Redline, free for iPhone.</li>
+<li>Open your friend's link again, or type the code under Join a friend.</li>
+</ol>
+<div class="stores"><a href="https://apps.apple.com/app/id6833073587"><img src="../app-store-badge.svg" alt="Download on the App Store" width="144" height="48"></a></div>
+</div></main>
+<footer><div class="wrap"><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../support/">Support</a><p>Made by Lorenzo Gangemi. Redline is a game; money in it is simulated.</p></div></footer>
+<script>
+const code = new URLSearchParams(location.search).get('code') || '';
+if (/^[0-9a-z]{6}$/i.test(code)) {
+  document.getElementById('code').textContent = code.toUpperCase();
+  document.getElementById('invite').hidden = false;
+}
+</script>
+</body>
+</html>

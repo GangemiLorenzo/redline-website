@@ -1,0 +1,7 @@
+{
+  "applinks": {
+    "details": [
+      { "appIDs": ["KAF322M8F6.com.lorenzogangemi.redline"], "components": [{ "/": "/join/*" }] }
+    ]
+  }
+}
