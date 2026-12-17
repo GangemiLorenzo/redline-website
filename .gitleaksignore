@@ -1,0 +1,6 @@
+# Cloudflare Web Analytics site token: public by design, every visitor's browser receives it.
+index.html:generic-api-key:76
+join/index.html:generic-api-key:50
+privacy/index.html:generic-api-key:71
+support/index.html:generic-api-key:36
+terms/index.html:generic-api-key:58

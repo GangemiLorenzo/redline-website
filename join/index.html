@@ -28,9 +28,10 @@
 <div id="invite" hidden>
 <p class="dim">Your code</p>
 <p class="code" id="code"></p>
+<p><a class="open" id="open">Open in Redline</a></p>
 </div>
 <ol class="steps">
-<li>Get Redline, free for iPhone.</li>
+<li>No Redline yet? Get it, free for iPhone.</li>
 <li>Open your friend's link again, or type the code under Join a friend.</li>
 </ol>
 <div class="stores"><a href="https://apps.apple.com/app/id6833073587"><img src="../app-store-badge.svg" alt="Download on the App Store" width="144" height="48"></a></div>
@@ -40,8 +41,12 @@
 const code = new URLSearchParams(location.search).get('code') || '';
 if (/^[0-9a-z]{6}$/i.test(code)) {
   document.getElementById('code').textContent = code.toUpperCase();
+  // Browsers inside other apps, and a typed address, do not open the app by themselves.
+  document.getElementById('open').href = 'com.lorenzogangemi.redline:///join/?code=' + code;
   document.getElementById('invite').hidden = false;
 }
 </script>
+<!-- Cloudflare Web Analytics: page views only, no cookies, nothing stored in the browser. Not in the app. -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js?token=3076cce41b5f4dab94282fef403c33a5"></script>
 </body>
 </html>

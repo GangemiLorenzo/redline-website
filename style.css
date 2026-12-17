@@ -35,6 +35,8 @@ footer a:hover { color: var(--text); }
 
 .code { font-size: 44px; font-weight: 800; letter-spacing: 8px; line-height: 1.2; margin: 0 0 28px; user-select: all; -webkit-user-select: all; }
 
+.open { display: grid; place-items: center; max-width: 320px; height: 56px; border-radius: 8px; background: var(--text); color: var(--bg); font-size: 18px; font-weight: 700; text-decoration: none; }
+
 /* Landing page */
 .wide { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
 .hero { display: grid; gap: 40px; padding-top: 24px; padding-bottom: 24px; align-items: center; }
